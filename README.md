@@ -1,1 +1,1 @@
-https://redkova.github.io/rsschool-cv/
+https://redkova.github.io/rsschool-cv/cv
